@@ -1,2 +1,2 @@
-# gmverse
-build on base network
+# GMverse Monorepo
+See LAUNCH.md for steps.
